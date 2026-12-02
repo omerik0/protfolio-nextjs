@@ -1,3 +1,5 @@
+import { ThemeToggle } from "./theme-toggle";
+
 // TODO: replace the placeholder texts below with your own details.
 const name = "Omer";
 const role = "Aspiring Web Developer";
@@ -23,11 +25,14 @@ export default function Home() {
   return (
     <div className="flex flex-1 justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="flex w-full max-w-3xl flex-col gap-16 px-6 py-20 sm:px-16">
-        <header className="flex flex-col gap-3">
-          <h1 className="text-4xl font-semibold tracking-tight text-black dark:text-zinc-50">
-            {name}
-          </h1>
-          <p className="text-xl text-zinc-600 dark:text-zinc-400">{role}</p>
+        <header className="flex items-start justify-between gap-4">
+          <div className="flex flex-col gap-3">
+            <h1 className="text-4xl font-semibold tracking-tight text-black dark:text-zinc-50">
+              {name}
+            </h1>
+            <p className="text-xl text-zinc-600 dark:text-zinc-400">{role}</p>
+          </div>
+          <ThemeToggle />
         </header>
 
         <section className="flex flex-col gap-3">
